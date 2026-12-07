@@ -1,6 +1,6 @@
-# Beadwork（拼豆工艺）
+# Beadwork
 
-[English](README.en.md) | **简体中文**
+[English](README.md) | [简体中文](README.zh_CN.md)
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-green?style=flat-square)
 ![Fabric](https://img.shields.io/badge/Fabric-0.15%2B-blue?style=flat-square)
@@ -8,68 +8,78 @@
 ![Java](https://img.shields.io/badge/Java-17-red?style=flat-square)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
-Beadwork 是一个基于 Architectury 的 Minecraft 1.20.1 拼豆模组，同时支持 **Fabric** 和 **Forge**。
+Beadwork is a perler bead crafting mod for Minecraft 1.20.1, built with
+Architectury and supporting both **Fabric** and **Forge**.
 
-在拼豆板上绘制像素图案，把作品烧制成型，再挂到武器、工具或护甲上，用一根带物理效果的线让它随动作摆动。
+Paint pixel art on bead boards, iron the beads into artwork, then hang the
+finished piece from a weapon, tool or armor piece and let it swing on a string.
 
-## 目录
+## Contents
 
-- [功能特性](#功能特性)
-- [环境要求](#环境要求)
-- [安装](#安装)
-- [构建](#构建)
-- [开发运行](#开发运行)
-- [项目结构](#项目结构)
-- [玩法简介](#玩法简介)
-- [常见问题](#常见问题)
-- [许可证](#许可证)
-- [作者与致谢](#作者与致谢)
+- [Features](#features)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Build](#build)
+- [Development](#development)
+- [Project Structure](#project-structure)
+- [Gameplay](#gameplay)
+- [FAQ](#faq)
+- [License](#license)
+- [Author and Credits](#author-and-credits)
 
-## 功能特性
+## Features
 
-- **80 种豆子颜色**：16 种基础色，每种 5 个明暗色阶
-- **未烧制 / 烧制豆子**：未烧制豆子可在飘色坊调色，再烧制成成品豆子
-- **拼豆板**：16×16、32×32、48×48、64×64、128×128 五种尺寸
-- **拼豆工作台**：调色板、镊子、豆针、参考图导入、无限豆子袋
-- **飘色坊**：白染料提亮、黑染料变暗，每次消耗 1 个染料
-- **作品挂件**：通过锻造台把作品挂到武器、工具或护甲上
-- **真实绳索效果**：作品会随角色移动、转身、走路而摆动，并与物品、玩家身体和世界方块碰撞
-- **挂件编辑**：在锻造台界面拖动坐标轴，调整起点/作品的位置、旋转和大小
-- **创造模式标签页**：所有物品都在“拼豆工艺 / Beadwork”标签页中
+- **80 bead colors**: 16 base colors with 5 shades each
+- **Unfired and fired beads**: color unfired beads in the Color Workshop, then
+  smelt them into finished beads
+- **Bead boards**: 16×16, 32×32, 48×48, 64×64 and 128×128
+- **Bead workbench**: palette, tweezers, bead pen, reference-image import and an
+  infinite bead bag
+- **Color Workshop**: white dye lightens, black dye darkens; one dye per
+  operation
+- **Artwork charms**: attach artwork to weapons, tools or armor at a smithing
+  table
+- **Realistic string**: the artwork swings when the player moves, turns or
+  walks, and collides with items, the player and world blocks
+- **Charm editor**: drag axis handles in the smithing screen to adjust the
+  start/artwork position, rotation and scale
+- **Creative tab**: all items are available in the "Beadwork" creative tab
 
-## 环境要求
+## Requirements
 
-| 项目 | 要求 |
+| Component | Requirement |
 | --- | --- |
 | Minecraft | 1.20.1 |
 | Java | 17 |
-| Fabric | Fabric Loader 0.15+ 与 Fabric API |
+| Fabric | Fabric Loader 0.15+ and Fabric API |
 | Forge | Forge 47.x |
-| Architectury API | 已内嵌，无需单独安装 |
+| Architectury API | Embedded; do not install separately |
 
-## 安装
+## Installation
 
 ### Fabric
 
-1. 安装 Minecraft 1.20.1 和 Fabric Loader 0.15+。
-2. 安装 **Fabric API**。
-3. 将 `beadwork-fabric-1.0.0.jar` 放入 `mods` 文件夹。
+1. Install Minecraft 1.20.1 and Fabric Loader 0.15+.
+2. Install **Fabric API**.
+3. Put `beadwork-fabric-1.0.0.jar` into the `mods` folder.
 
 ### Forge
 
-1. 安装 Minecraft 1.20.1 和 Forge 47.x。
-2. 将 `beadwork-forge-1.0.0.jar` 放入 `mods` 文件夹。
+1. Install Minecraft 1.20.1 and Forge 47.x.
+2. Put `beadwork-forge-1.0.0.jar` into the `mods` folder.
 
-> **不要额外安装 Architectury API。** 本模组的 jar 已经内嵌 Architectury；如果再放入独立的 `architectury-forge-*.jar`，Forge 可能因为重复的 API 而启动失败。
+> **Do not install a separate Architectury API jar.** The mod jars already
+> embed Architectury. A second `architectury-forge-*.jar` can make Forge fail
+> to start because the API is loaded twice.
 
-### 服务端
+### Servers
 
-- Forge 服务端：放入 `beadwork-forge-1.0.0.jar`。
-- Fabric 服务端：放入 `beadwork-fabric-1.0.0.jar` 和 **Fabric API**。
+- Forge server: install `beadwork-forge-1.0.0.jar`.
+- Fabric server: install `beadwork-fabric-1.0.0.jar` **and Fabric API**.
 
-## 构建
+## Build
 
-需要 JDK 17。
+JDK 17 is required.
 
 ```bash
 # Windows
@@ -79,100 +89,117 @@ gradlew.bat clean build
 ./gradlew clean build
 ```
 
-构建产物：
+Build output:
 
-| 平台 | 文件 |
+| Platform | File |
 | --- | --- |
 | Fabric | `fabric/build/libs/beadwork-fabric-1.0.0.jar` |
 | Forge | `forge/build/libs/beadwork-forge-1.0.0.jar` |
 
-只分发上面两个主 jar；`-dev-shadow` 和 `-sources` 不需要给玩家。
+Distribute only the two main jars above. The `-dev-shadow` and `-sources` jars
+are not needed by players.
 
-> 如果更换了电脑，请把 `gradle.properties` 里的 `org.gradle.java.home` 改成你本机 JDK 17 的路径，或删除该项。
+> When moving to another computer, change `org.gradle.java.home` in
+> `gradle.properties` to a local JDK 17 path, or remove the setting.
 
-## 开发运行
+## Development
 
 ```bash
-# 开发客户端
+# Development clients
 run-fabric.bat
 run-forge.bat
 
-# 或使用 Gradle
+# Or with Gradle
 ./gradlew :fabric:runClient
 ./gradlew :forge:runClient
 ```
 
-Forge 开发客户端默认用户名是 `Player1`；Fabric 的用户名由 `gradle.properties` 中的 `minecraft_username` 控制。
+The Forge development client uses the username `Player1` by default. The Fabric
+username is controlled by `minecraft_username` in `gradle.properties`.
 
-## 项目结构
+## Project Structure
 
 ```text
-common/  共享代码（方块、物品、菜单、配方、客户端渲染与挂件物理）
-fabric/  Fabric 入口与资源
-forge/   Forge 入口与资源
+common/  Shared code (blocks, items, menus, recipes, client rendering, charm physics)
+fabric/  Fabric entrypoints and resources
+forge/   Forge entrypoints and resources
 ```
 
-## 玩法简介
+## Gameplay
 
-### 1. 制作豆子
+### 1. Making beads
 
-- 用粘土球和染料合成未烧制豆子。
-- 把未烧制豆子放入熔炉，烧制成成品豆子。
+- Craft unfired beads from clay balls and dyes.
+- Smelt unfired beads into finished beads.
 
-### 2. 拼豆
+### 2. Beading
 
-- 用木棍和上一级拼豆板合成更大的拼豆板。
-- 把拼豆板放进拼豆工作台，选择颜色，用镊子或豆针摆放豆子。
-- 工作台支持导入 `bead_images` 文件夹中的 png/jpg 参考图；可以平移、缩放、拉伸，并显示最近的色号。
-- 完成后点击“完成”生成作品。
+- Craft larger bead boards from sticks and the previous board tier.
+- Put a bead board into the bead workbench, choose colors, and place beads with
+  tweezers or the bead pen.
+- The workbench can import png/jpg reference images from the `bead_images`
+  folder. Images can be panned, scaled and stretched, with nearest-color codes
+  shown on hover.
+- Click "Finish" to create an artwork item.
 
-### 3. 飘色坊
+### 3. Color Workshop
 
-- 6 个输入槽 + 6 个输出槽 + 1 个染料槽。
-- 白染料：把未烧制豆子提亮一个色阶。
-- 黑染料：把未烧制豆子变暗一个色阶。
-- 每次处理一组豆子，消耗 1 个染料。
+- 6 input slots, 6 output slots and 1 dye slot.
+- White dye: lightens unfired beads by one shade.
+- Black dye: darkens unfired beads by one shade.
+- Each operation processes one group of beads and consumes one dye.
 
-### 4. 作品挂件
+### 4. Artwork charms
 
-- 在锻造台中使用：**作品 + 装备 + 线 / 粘液球**。
-- 线：作品会悬挂并摆动，支持与装备、玩家身体、世界方块碰撞。
-- 粘液球：作品固定在装备上。
-- 在锻造台界面里可以切换“起点 / 作品”和“位置 / 旋转 / 缩放”，拖动坐标轴实时调整。
-- 取下：把带挂件的装备单独放进合成栏，会返回原装备和作品。
+- Smithing table recipe: **artwork + equipment + string / slime ball**.
+- String: the artwork hangs and swings, colliding with the equipment, the
+  player and world blocks.
+- Slime ball: the artwork is fixed to the equipment.
+- In the smithing screen, switch between "Start / Artwork" and
+  "Position / Rotation / Scale", then drag the axis handles.
+- Detach: put the decorated equipment alone into a crafting grid to get the
+  equipment and the artwork back.
 
-### 5. 创造模式
+### 5. Creative mode
 
-创造模式物品栏中新增“拼豆工艺 / Beadwork”标签页，包含全部拼豆相关物品；也可以直接在该标签页中搜索。
+The creative inventory has a "Beadwork" tab containing all Beadwork items. You
+can search directly inside that tab.
 
-## 常见问题
+## FAQ
 
-**创造模式搜索不到物品？**
+**I cannot find the items in creative search.**
 
-请切到“拼豆工艺 / Beadwork”标签页。Minecraft 1.20.1 的创造搜索只会索引已经加入创造标签页的物品。
+Switch to the "Beadwork" creative tab. Minecraft 1.20.1 only indexes items that
+have been added to a creative tab.
 
-**Forge 启动时提示 `Can't get event bus for mod 'beadwork'`？**
+**Forge says `Can't get event bus for mod 'beadwork'`.**
 
-请不要安装独立的 Architectury API。删除 `mods/architectury-forge-*.jar`，只保留本模组的 Forge jar。
+Do not install a standalone Architectury API. Remove
+`mods/architectury-forge-*.jar` and keep only the Beadwork Forge jar.
 
-**128×128 拼豆板看不清？**
+**The 128×128 board is hard to see.**
 
-128 板在总览中按 1.5 像素/格显示，使用工作台右上角的放大镜进入 16×16 放大视图逐格编辑。
+The 128 board is shown at 1.5 pixels per cell in the overview. Use the magnifier
+button in the top-right corner of the workbench to open a 16×16 zoomed view.
 
-**升级后旧世界内容丢失？**
+**Content disappeared after upgrading.**
 
-本模组 id 为 `beadwork`。测试或升级前请备份存档；如果你之前使用过其他 id 的开发版本，请新建世界测试。
+The mod id is `beadwork`. Back up your world before testing or upgrading. If
+you used an earlier development build with a different id, test in a new world.
 
-## 许可证
+## License
 
-本项目使用 MIT 许可证，详见 [LICENSE](LICENSE)。
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for
+details.
 
-## 作者与致谢
+## Author and Credits
 
-- 作者：**zky**
-- 感谢 Architectury、Fabric、Forge 与 Minecraft 提供的平台和 API。
-- 挂件物理与碰撞的实现思路参考了 Brainlayers。
+- Author: **zky**
+- Thanks to Architectury, Fabric, Forge and Minecraft for their platforms and
+  APIs.
+- The hanging-artwork physics and collision approach was inspired by
+  Brainlayers.
 
 ---
 
-本项目与 Mojang Studios / Microsoft 无关。
+This project is not affiliated with Mojang Studios or Microsoft.
