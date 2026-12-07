@@ -9,21 +9,21 @@ architectury {
 
 loom {
     forge {
-        mixinConfig "template-mod.mixins.json"
+        mixinConfig "beadwork.mixins.json"
     }
     runs {
         client {
             client()
             name "Forge Client"
             runDir "run/client"
-            vmArgs "-Dneoforge.enabledGameTestNamespace=template-mod"
+            vmArgs "-Dneoforge.enabledGameTestNamespace=beadwork"
             programArgs "--username", "Player1"
         }
         server {
             server()
             name "Forge Server"
             runDir "run/server"
-            vmArgs "-Dneoforge.enabledGameTestNamespace=template-mod"
+            vmArgs "-Dneoforge.enabledGameTestNamespace=beadwork"
         }
     }
 }
@@ -65,12 +65,12 @@ jar {
 	
 	manifest {
 		attributes([
-			'Specification-Title'     : 'Template Mod',
-			'Specification-Vendor'    : 'Template Author',
+			'Specification-Title'     : 'Beadwork',
+			'Specification-Vendor'    : 'zky',
 			'Specification-Version'   : '1',
 			'Implementation-Title'    : project.name,
 			'Implementation-Version'  : project.version,
-			'Implementation-Vendor'   : 'Template Author'
+			'Implementation-Vendor'   : 'zky'
 		])
 	}
 }
@@ -102,11 +102,11 @@ tasks.named('processResources', ProcessResources).configure {
         forge_version: project.forge_version,
         forge_version_range: '[47,48)',
         loader_version_range: '[47,)',
-        mod_id: 'template-mod',
-        mod_name: 'Template Mod',
+        mod_id: 'beadwork',
+        mod_name: 'Beadwork',
         mod_version: project.version,
-        mod_authors: 'Template Author',
-        mod_description: 'Template Mod for Architectury'
+        mod_authors: 'zky',
+        mod_description: 'A perler bead crafting mod: paint bead boards, iron artwork, and hang it from tools and armor.'
     ]
 
     inputs.properties replaceProperties
@@ -150,7 +150,7 @@ sourceSets {
             // Avoid JPMS split-package: keep top-level network package only in common
         }
         resources {
-            exclude 'assets/template-mod/lang/*.json'
+            exclude 'assets/beadwork/lang/*.json'
         }
     }
 }

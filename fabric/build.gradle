@@ -98,7 +98,7 @@ sourceSets {
             // Avoid JPMS split-package with shaded common (network package) in dev runtime
         }
         resources {
-            exclude 'assets/template-mod/lang/*.json'
+            exclude 'assets/beadwork/lang/*.json'
             exclude 'pack.mcmeta'
         }
     }

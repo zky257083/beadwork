@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "beadwork:item/unfired_pink_beads_light1"
+  }
+}

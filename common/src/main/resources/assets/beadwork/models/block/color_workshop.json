@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "beadwork:block/color_workshop_top",
+    "side": "beadwork:block/color_workshop_side",
+    "bottom": "beadwork:block/color_workshop_side"
+  }
+}

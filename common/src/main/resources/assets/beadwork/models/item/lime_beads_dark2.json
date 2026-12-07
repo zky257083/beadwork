@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "beadwork:item/lime_beads_dark2"
+  }
+}

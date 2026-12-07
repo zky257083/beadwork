@@ -4,20 +4,21 @@ loaderVersion = "[47,)"
 license = "MIT"
 
 [[mods]]
-modId = "template-mod"
+modId = "beadwork"
 version = "${mod_version}"
-displayName = "Template Mod"
-authors = "Template Author"
-description = '''Template Mod for Architectury'''
+displayName = "Beadwork"
+authors = "zky"
+description = '''A perler bead crafting mod: paint bead boards, iron artwork, and hang it from tools and armor.'''
+logoFile = "icon.png"
 
-[[dependencies.template-mod]]
+[[dependencies.beadwork]]
 modId = "forge"
 mandatory = true
 versionRange = "[47,48)"
 ordering = "NONE"
 side = "BOTH"
 
-[[dependencies.template-mod]]
+[[dependencies.beadwork]]
 modId = "minecraft"
 mandatory = true
 versionRange = "[1.20.1,1.21)"

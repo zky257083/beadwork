@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "group": "fired_beads",
+  "ingredient": {
+    "item": "beadwork:unfired_gray_beads_light2"
+  },
+  "result": "beadwork:gray_beads_light2"
+}

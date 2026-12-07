@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "group": "fired_beads",
+  "ingredient": {
+    "item": "beadwork:unfired_black_beads_dark2"
+  },
+  "result": "beadwork:black_beads_dark2"
+}
